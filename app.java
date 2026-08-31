@@ -4,8 +4,8 @@ public class calc
 	{
 		int a=20;
 		int b=10;
-		system.out.println("Sum is:"+(a+b));
-		system.out.println("Difference is:"+(a-b));
-		system.out.println("Product is:"+(a*b));
+		System.out.println("Sum is:"+(a+b));
+		System.out.println("Difference is:"+(a-b));
+		System.out.println("Product is:"+(a*b));
 	}
 }
